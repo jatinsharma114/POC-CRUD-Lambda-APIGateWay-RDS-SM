@@ -1,0 +1,30 @@
+# Maven target directory
+/target/
+
+# Logs
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build tools
+.mvn/wrapper/maven-wrapper.jar
+
+# Environment & Secret files
+*.env
+application-*.yml
+application-*.properties
+
+# AWS credentials (avoid pushing these)
+.aws/
